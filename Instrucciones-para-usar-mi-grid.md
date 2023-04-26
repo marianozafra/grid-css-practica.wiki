@@ -10,3 +10,5 @@ Este es un ejemplo de creación de una página wiki.
 1. Primer item ordenado
 2. Segundo item ordenado
 3. Tercer item ordenado
+
+(Enlace a mariano.zafra.com)[http://www.mariano.zafra.com]
