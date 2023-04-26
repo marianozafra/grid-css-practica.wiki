@@ -12,3 +12,8 @@ Este es un ejemplo de creación de una página wiki.
 3. Tercer item ordenado
 
 [Enlace a mariano.zafra.com](http://www.marianozafra.com/)
+
+```
+Ejemplo de código
+
+```
