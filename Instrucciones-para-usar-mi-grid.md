@@ -5,3 +5,7 @@ Este es un ejemplo de creación de una página wiki.
 
 - Primer item
 - Segundo item
+
+1. Primer item ordenado
+2. Segundo item ordenado
+3. Tercer item ordenado
