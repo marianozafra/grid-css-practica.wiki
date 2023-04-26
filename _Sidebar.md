@@ -1,6 +1,6 @@
 ### [Home](Home)
 
 
-## [Instrucciones para usar mi grid](Instrucciones para usar mi grid)
+## [Instrucciones](Instrucciones)
 
 ## [Contacto](Contacto)
