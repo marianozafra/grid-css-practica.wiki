@@ -1,0 +1,1 @@
+![grid.png image](https://raw.githubusercontent.com/marianozafra/grid-css-practica/main/img/grid.png)
