@@ -2,7 +2,7 @@
 
 
 ### [Instrucciones](Instrucciones)
-1. [Pagina 4](Pagina 4)
+1. [Rules](Rules)
 2. [Contacto](Contacto)
 
 ### [Contacto](Contacto)
